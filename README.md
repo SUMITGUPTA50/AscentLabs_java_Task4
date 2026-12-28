@@ -1,6 +1,6 @@
 ---
 
-### 4. Task 4 — `AscentLabs_Java_Task4/README.md` (`MessSplit.java`)
+## Task 4 — `AscentLabs_Java_Task4/README.md` (`MessSplit.java`)
 
 ```markdown
 # AscentLabs_Java_Task4
